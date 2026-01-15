@@ -1,0 +1,11 @@
+# Ignore credentials
+credentials.py
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore the local logs and database (optional, but good practice)
+security_log.txt
+file_db.json
+test_folder/
